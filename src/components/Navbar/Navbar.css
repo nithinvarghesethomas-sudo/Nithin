@@ -9,12 +9,13 @@
 
   padding: 15px 40px;
 
-  background: linear-gradient(135deg, #f6fbff 0%, #eef6ff 100%);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, rgba(248, 251, 255, 0.96) 0%, rgba(238, 244, 255, 0.96) 100%);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(20, 66, 114, 0.12);
+  box-shadow: 0 10px 30px rgba(16, 35, 60, 0.06);
 
   color: var(--text);
+  animation: fadeDown 0.7s ease both;
 }
 
 /* Logo */
@@ -38,12 +39,13 @@
   text-decoration: none;
   font-weight: 500;
   position: relative;
-  transition: 0.3s;
+  transition: 0.3s ease;
 }
 
 /* Hover effect */
 .navbar a:hover {
   color: var(--primary);
+  transform: translateY(-1px);
 }
 
 /* Active link */
@@ -59,14 +61,11 @@
   bottom: -5px;
   width: 0%;
   height: 2px;
-  background: var(--primary);
-  transition: 0.3s;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transition: 0.3s ease;
 }
 
-.navbar a:hover::after {
-  width: 100%;
-}
-
+.navbar a:hover::after,
 .navbar a.active::after {
   width: 100%;
 }
@@ -91,18 +90,20 @@
 /* Theme Toggle */
 .theme-toggle-container button {
   padding: 8px 12px;
-  background: var(--primary);
+  background: linear-gradient(135deg, var(--primary), var(--accent));
   color: white;
   border: none;
-  border-radius: 6px;
+  border-radius: 999px;
   cursor: pointer;
   font-weight: 600;
   font-size: 0.9rem;
-  transition: opacity 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 18px rgba(20, 66, 114, 0.2);
 }
 
 .theme-toggle-container button:hover {
-  opacity: 0.8;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(20, 66, 114, 0.25);
 }
 
 /* Mobile Responsiveness */

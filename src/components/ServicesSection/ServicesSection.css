@@ -1,18 +1,31 @@
 .services {
   padding: 80px 10%;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef5ff 100%);
 }
 
 .services h2 {
   text-align: center;
-  color: var(--primary);
-  margin-bottom: 40px;
+  color: var(--text);
+  margin-bottom: 16px;
   font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+.services h2::after {
+  content: "";
+  width: 72px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 999px;
 }
 
 .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px;
+  margin-top: 32px;
 }
 
 /* Mobile Responsiveness */
@@ -23,7 +36,7 @@
 
   .services h2 {
     font-size: 2rem;
-    margin-bottom: 30px;
+    margin-bottom: 12px;
   }
 
   .services-grid {
@@ -39,7 +52,7 @@
 
   .services h2 {
     font-size: 1.5rem;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
   }
 
   .services-grid {

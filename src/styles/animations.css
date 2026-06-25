@@ -46,6 +46,17 @@
   }
 }
 
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* =========================
    HERO SECTION
 ========================= */
@@ -71,13 +82,13 @@
   border-radius: 18px;
   overflow: hidden;
   transition: all 0.35s ease;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 25px rgba(16, 35, 60, 0.08);
   animation: fadeUp 0.8s ease;
 }
 
 .service-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+  box-shadow: 0 18px 40px rgba(16, 35, 60, 0.14);
 }
 
 .service-card img {
@@ -117,7 +128,7 @@
   content: "";
   width: 80px;
   height: 4px;
-  background: #2563eb;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
   display: block;
   margin: 12px auto 0;
   border-radius: 50px;

@@ -1,14 +1,14 @@
 :root {
-  --primary: #FF6B35;
-  --secondary: #F7931E;
-  --background: #FFFFFF;
-  --card: #F8F9FA;
-  --text: #1a1a1a;
-  --gray: #666666;
-  --border: #E8E8E8;
-  --accent: #004E89;
-  --success: #06D6A0;
-  --warning: #FFD166;
+  --primary: #144272;
+  --secondary: #2f6ea8;
+  --background: #f8fbff;
+  --card: #ffffff;
+  --text: #10233c;
+  --gray: #60708a;
+  --border: #dfe7f0;
+  --accent: #1d4ed8;
+  --success: #2f8f7f;
+  --warning: #f59e0b;
 }
 
 /* Light theme only */

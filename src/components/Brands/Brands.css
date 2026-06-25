@@ -1,11 +1,11 @@
 .brands {
   padding: 60px 10%;
   text-align: center;
-  background: linear-gradient(135deg, #F8F9FA 0%, #FFFFFF 100%);
+  background: linear-gradient(135deg, #f7faff 0%, #eff4fb 100%);
 }
 
 .brands h2 {
-  color: black;;
+  color: var(--text);
   margin-bottom: 10px;
   font-size: 2.5rem;
   font-weight: 700;
@@ -27,38 +27,39 @@
 
 .brand-card {
   padding: 20px;
-  background: rgb(255, 255, 255);
+  background: rgba(255, 255, 255, 0.96);
   color: var(--text);
-  border-radius: 12px;
-  transition: all 0.3s ease;
-  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
-  border: 2px solid transparent;
+  border-radius: 16px;
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 24px rgba(16, 35, 60, 0.08);
+  border: 1px solid rgba(20, 66, 114, 0.08);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 8px;
   min-height: 100px;
+  animation: fadeUp 0.75s ease both;
 }
 
 .brand-name {
   font-size: 1.1rem;
   font-weight: 600;
-  color: black;
+  color: var(--text);
 }
 
 .brand-category {
   font-size: 0.85rem;
-  color: black;
-  background: rgba(255, 107, 53, 0.1);
+  color: var(--primary);
+  background: rgba(20, 66, 114, 0.08);
   padding: 4px 12px;
-  border-radius: 20px;
+  border-radius: 999px;
 }
 
 .brand-card:hover {
-  transform: translateY(-8px);
-  border-color: var(--primary);
-  box-shadow: 0 8px 20px rgba(255, 107, 53, 0.2);
+  transform: translateY(-8px) scale(1.01);
+  border-color: rgba(20, 66, 114, 0.16);
+  box-shadow: 0 16px 34px rgba(16, 35, 60, 0.14);
 }
 
 /* Mobile Responsiveness */
