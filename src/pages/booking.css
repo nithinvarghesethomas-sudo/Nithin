@@ -1,0 +1,134 @@
+.bookingContainer {
+  padding: 80px 10%;
+  color: var(--text);
+  text-align: center;
+  min-height: 80vh;
+}
+
+.bookingContainer h2 {
+  font-size: 2.5rem;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.booking-subtitle {
+  color: var(--gray);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.bookingForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  margin: auto;
+  background: var(--card);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.bookingForm input,
+.bookingForm select {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 2px solid var(--border);
+  background: var(--background);
+  color: var(--text);
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.bookingForm input:focus,
+.bookingForm select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.bookingForm button {
+  padding: 14px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 10px;
+}
+
+.bookingForm button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);
+}
+
+.bookingForm button:active {
+  transform: translateY(0);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .bookingContainer {
+    padding: 60px 5%;
+  }
+
+  .bookingContainer h2 {
+    font-size: 2rem;
+  }
+
+  .bookingForm {
+    padding: 30px 20px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bookingContainer {
+    padding: 40px 5%;
+    min-height: auto;
+  }
+
+  .bookingContainer h2 {
+    font-size: 1.5rem;
+  }
+
+  .booking-subtitle {
+    font-size: 1rem;
+  }
+
+  .bookingForm {
+    padding: 20px 15px;
+    gap: 15px;
+    max-width: 100%;
+  }
+
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .bookingForm input,
+  .bookingForm select {
+    padding: 10px 12px;
+    font-size: 16px;
+  }
+
+  .bookingForm button {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}

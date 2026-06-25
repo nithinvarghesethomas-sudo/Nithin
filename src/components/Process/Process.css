@@ -1,0 +1,40 @@
+.process {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.process h2 {
+  color: white;
+  margin-bottom: 40px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.process-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  transition: .3s;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+}
+
+.process-card span {
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #00d4ff;
+  color: black;
+  font-weight: bold;
+  margin-bottom: 15px;
+}

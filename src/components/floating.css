@@ -1,0 +1,73 @@
+.fabContainer {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 999;
+}
+
+/* small buttons */
+.fabMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  animation: fadeUp 0.3s ease-in-out;
+}
+
+.fabItem {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.fabItem:hover {
+  transform: scale(1.1);
+}
+
+.wa {
+  background: #25d366;
+}
+
+.call {
+  background: #007bff;
+}
+
+/* main button */
+.fabMain {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: #00d4ff;
+  color: black;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #00d4ff;
+  transition: 0.3s;
+}
+
+.fabMain:hover {
+  transform: rotate(90deg);
+}
+
+/* animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

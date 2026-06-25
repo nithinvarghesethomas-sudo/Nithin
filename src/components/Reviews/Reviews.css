@@ -1,0 +1,23 @@
+.reviews{
+  padding:80px 10%;
+}
+
+.reviews h2{
+  text-align:center;
+  color:black;
+  margin-bottom:40px;
+}
+
+.review-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.review-card{
+  background:white;
+  color:black;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 15px rgba(0, 0, 0, 0.1); 
+}

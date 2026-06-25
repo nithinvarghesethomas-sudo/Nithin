@@ -1,0 +1,28 @@
+.booking-cta {
+  padding: 80px 10%;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #00d4ff,
+    #0f172a
+  );
+}
+
+.booking-cta h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.booking-cta p {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  padding: 12px 25px;
+  background: rgb(177, 110, 110);
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}

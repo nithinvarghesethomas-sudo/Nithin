@@ -1,0 +1,188 @@
+.gallery {
+  padding: 80px 10%;
+}
+
+.gallery h2 {
+  text-align: center;
+  color: inherit;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Slider Container */
+.gallery-slider-container {
+  position: relative;
+  margin-bottom: 50px;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.gallery-slider {
+  position: relative;
+  width: 100%;
+  padding-bottom: 66.67%;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.slider-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.8;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Navigation Buttons */
+.slider-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  cursor: pointer;
+  font-size: 24px;
+  transition: background 0.3s ease;
+  z-index: 10;
+  border-radius: 5px;
+}
+
+.slider-button:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.prev-button {
+  left: 10px;
+}
+
+.next-button {
+  right: 10px;
+}
+
+/* Dots Indicators */
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dot.active {
+  background: white;
+}
+
+.dot:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Grid Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .gallery {
+    padding: 60px 5%;
+  }
+
+  .gallery h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .gallery-slider-container {
+    margin-bottom: 30px;
+  }
+
+  .slider-button {
+    padding: 10px 15px;
+    font-size: 18px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .gallery-grid img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    padding: 40px 5%;
+  }
+
+  .gallery h2 {
+    font-size: 1.5rem;
+  }
+
+  .slider-button {
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+
+  .slider-dots {
+    bottom: 10px;
+    gap: 8px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .gallery-grid img {
+    height: 120px;
+  }
+}

@@ -1,0 +1,10 @@
+body {
+  background: var(--background);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme {
+  background: var(--background);
+  color: var(--text);
+}

@@ -1,0 +1,36 @@
+.service-page{
+  padding:120px 10%;
+  min-height:100vh;
+  background:linear-gradient(135deg, #f6fbff 0%, #eef6ff 100%);
+  color:var(--text);
+}
+
+.service-page h1{
+  text-align:center;
+  color:var(--text);
+  margin-bottom:50px;
+}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.service-card{
+  background:#ffffff;
+  padding:30px;
+  border-radius:15px;
+  transition:.3s;
+  cursor:pointer;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.service-card h3{
+  color:#060606;
+  margin-bottom:15px;
+}
