@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import "./Navbar.css";
-import logo from "../../assets/logo/Ansena-Logo.png";
+import logo from "../../assets/logo/ansena-logo.png";
 
 function Navbar() {
   const location = useLocation();
